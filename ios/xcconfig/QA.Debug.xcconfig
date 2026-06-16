@@ -1,0 +1,7 @@
+// QA flavor — Debug build type
+#include? "../Pods/Target Support Files/Pods-DemoCiCdKit/Pods-DemoCiCdKit.debug-qa.xcconfig"
+
+ENVFILE=../.env.qa
+
+PRODUCT_NAME = DemoCiCdKit QA
+PRODUCT_BUNDLE_IDENTIFIER = com.codeandtheory.democicdkit.qa
